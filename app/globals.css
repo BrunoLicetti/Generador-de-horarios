@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F8FAFC;
+    color: #0f172a;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+.header-glass {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #E2E8F0;
+  backdrop-filter: blur(8px);
+}
+
+.sidebar-card {
+  background-color: #FFFFFF;
+  border-right: 1px solid #E2E8F0;
+}
+
+/* Custom course blocks for Sleek Interface theme */
+.course-blue {
+  background-color: #EFF6FF !important;
+  color: #1E40AF !important;
+  border-color: #3B82F6 !important;
+}
+
+.course-indigo {
+  background-color: #EEF2FF !important;
+  color: #3730A3 !important;
+  border-color: #6366F1 !important;
+}
+
+.course-rose {
+  background-color: #FFF1F2 !important;
+  color: #9F1239 !important;
+  border-color: #F43F5E !important;
+}
+
+.course-emerald {
+  background-color: #ECFDF5 !important;
+  color: #065F46 !important;
+  border-color: #10B981 !important;
+}
+
+.course-amber {
+  background-color: #FFFBEB !important;
+  color: #92400E !important;
+  border-color: #F59E0B !important;
+}
+
+/* Print Styles for PDF export */
+@media print {
+  @page {
+    size: landscape;
+    margin: 10mm;
+  }
+
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  .no-print,
+  header,
+  footer,
+  .stepper-nav,
+  .action-buttons {
+    display: none !important;
+  }
+
+  .printable-area {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .printable-card {
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}

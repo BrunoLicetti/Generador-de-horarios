@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Horarios de Matrícula",
+  "description": "Simulador de horarios universitarios con OCR impulsado por IA y motor de optimización CSP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
